@@ -63,3 +63,4 @@ package-lock.json
 /ios/Pods/
 /ios/.DS_Store
 android/java_pid40242.hprof
+config.bat
